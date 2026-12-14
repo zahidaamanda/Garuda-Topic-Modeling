@@ -15,10 +15,11 @@ Tiga model pemodelan topik dibandingkan, yaitu **LDA** (Bag-of-Words), **NMF** (
 - **Program studi:** S1 Sains Data, Universitas Negeri Surabaya
 - **Kelas:** 2025G
 - **Dosen pengampu:** Ulfa Siti Nuraini, S.Stat., M.Stat.
+- **Kelompok:** 10
 - **Anggota:**
-  1. **Kezia Afiya Aulia** — `25031554031`
-  2. **Zahida Amanda Rahma** — `25031554033`
-  3. **Thessalonica Alexandra Dominique Rebecca** — `25031554084`
+  1. **Kezia Afiya Aulia** — 2503155403
+  2. **Zahida Amanda Rahma** — 25031554033
+  3. **Thessalonica Alexandra Dominique Rebecca** — 25031554084
 
 ---
 
